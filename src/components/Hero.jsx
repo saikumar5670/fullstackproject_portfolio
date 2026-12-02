@@ -1,10 +1,11 @@
-import { ArrowRight, Mail, MapPin, Github, Linkedin, User, GraduationCap } from 'lucide-react';
+import { ArrowRight, Mail, MapPin, Github, Linkedin, GraduationCap } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
+import profilePhoto from '../assets/profile-photo.jpeg';
 import './Hero.css';
 
 /**
  * Hero section introducing the developer with clear CTAs,
- * social links, and a professional profile image placeholder.
+ * social links, and a profile photo.
  */
 function Hero({ onPlaceholderLink }) {
   const handleSocialClick = (event, item, label) => {
@@ -83,7 +84,7 @@ function Hero({ onPlaceholderLink }) {
           </div>
         </div>
 
-        {/* Profile Image Placeholder Card */}
+        {/* Profile Card */}
         <div className="hero__visual">
           <div className="profile-frame">
             <div className="profile-frame__glow" aria-hidden="true" />
@@ -96,13 +97,13 @@ function Hero({ onPlaceholderLink }) {
               </div>
 
               <div className="profile-card__avatar">
-                <div className="profile-card__avatar-ring">
-                  <User size={60} strokeWidth={1.5} aria-hidden="true" />
-                </div>
-                <span className="profile-card__placeholder-tag">Profile Photo Placeholder</span>
-                <p className="profile-card__placeholder-hint">
-                  Replace with your headshot in <code>src/assets/</code>
-                </p>
+                <img
+                  src={profilePhoto}
+                  alt={PERSONAL_INFO.name}
+                  className="profile-card__photo"
+                />
+                <span className="profile-card__name">{PERSONAL_INFO.name}</span>
+                <p className="profile-card__role">{PERSONAL_INFO.role}</p>
               </div>
 
               <div className="profile-card__meta">

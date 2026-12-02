@@ -203,20 +203,18 @@
   text-align: center;
 }
 
-.profile-card__avatar-ring {
-  width: 132px;
-  height: 132px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--accent-soft);
-  border: 2px dashed var(--accent-primary);
-  color: var(--accent-primary-hover);
+.profile-card__photo {
+  display: block;
+  width: min(100%, 220px);
+  height: 240px;
+  object-fit: cover;
+  object-position: center 28%;
+  border: 2px solid var(--accent-primary);
+  border-radius: 22px;
   margin-bottom: 18px;
 }
 
-.profile-card__placeholder-tag {
+.profile-card__name {
   font-family: var(--font-mono);
   font-size: 0.8rem;
   font-weight: 500;
@@ -227,14 +225,9 @@
   margin-bottom: 8px;
 }
 
-.profile-card__placeholder-hint {
+.profile-card__role {
   font-size: 0.82rem;
   color: var(--text-muted);
-}
-
-.profile-card__placeholder-hint code {
-  font-family: var(--font-mono);
-  color: var(--accent-secondary);
 }
 
 .profile-card__meta {
